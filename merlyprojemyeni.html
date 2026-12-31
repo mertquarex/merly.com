@@ -4,13 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Merly Ofis Yazılımı — Hüseyin Atabey | Gaziantep İşletme Yönetim Yazılımları</title>
-    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Space Grotesk & Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-    <!-- Tailwind Konfigürasyonu -->
     <script>
         tailwind.config = {
             theme: {
@@ -38,7 +35,6 @@
             overflow-x: hidden;
             max-width: 100%;
         }
-        /* iOS Safari otomatik yakınlaştırma engeli */
         input, select, textarea {
             font-size: 16px;
         }
@@ -95,11 +91,9 @@
 </head>
 <body class="antialiased selection:bg-amberaccent selection:text-white pb-24 lg:pb-0">
 
-    <!-- 1. Yapışkan Navigasyon Barı -->
     <header class="fixed top-0 left-0 right-0 z-50 glass-nav transition-all duration-300">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16 sm:h-20">
-                <!-- Marka Logosu -->
                 <a href="#" class="flex items-center gap-2.5 sm:gap-3 group min-w-0">
                     <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-amberaccent to-amberlight flex items-center justify-center shadow-lg shadow-amberaccent/20 shrink-0">
                         <svg class="w-5 h-5 sm:w-6 sm:h-6 text-obsidian" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
@@ -115,7 +109,6 @@
                     </div>
                 </a>
 
-                <!-- Masaüstü Menü Linkleri -->
                 <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-[#a8a29e]">
                     <a href="#cozumler" class="hover:text-amberlight transition-colors">Çözümler</a>
                     <a href="#ozellikler" class="hover:text-amberlight transition-colors">Avantajlar</a>
@@ -123,7 +116,6 @@
                     <a href="#iletisim" class="hover:text-amberlight transition-colors">İletişim</a>
                 </nav>
 
-                <!-- CTA Butonu & Mobil Menü İkonu -->
                 <div class="flex items-center gap-2 sm:gap-3 shrink-0">
                     <a href="#iletisim" onclick="openWhatsAppQuick(event)" class="hidden sm:inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl bg-amberaccent hover:bg-amber-600 text-white text-sm font-semibold transition-all shadow-lg shadow-amberaccent/20">
                         <span>WhatsApp / Demo</span>
@@ -140,7 +132,6 @@
             </div>
         </div>
 
-        <!-- Mobil Menü Paneli -->
         <div id="mobileMenu" class="hidden lg:hidden bg-surface border-b border-borderline px-4 pt-2 pb-6 space-y-1">
             <a href="#cozumler" class="block py-3 px-2 rounded-lg text-base text-[#fafaf9] hover:bg-card hover:text-amberlight">Çözümler</a>
             <a href="#ozellikler" class="block py-3 px-2 rounded-lg text-base text-[#fafaf9] hover:bg-card hover:text-amberlight">Avantajlar</a>
@@ -153,7 +144,6 @@
         </div>
     </header>
 
-    <!-- 2. Hero Bölümü -->
     <section class="relative pt-24 pb-14 sm:pt-32 sm:pb-20 lg:pt-40 lg:pb-28 overflow-hidden">
         <div class="hero-glow"></div>
         <div class="hero-glow-left"></div>
@@ -173,7 +163,6 @@
                     Tarayıcı içi <strong class="text-[#fafaf9]">localStorage</strong> ile internetsiz çalışan, tek tıkla <strong class="text-[#fafaf9]">JSON yedek</strong> alıp geri yükleyen, yeni kayıtlarda yedekleme uyarısı veren ve işletmenize özel uyarlanan B2B çözümler.
                 </p>
 
-                <!-- Hero CTA Butonları -->
                 <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4 mb-10 sm:mb-14">
                     <a href="#cozumler" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 sm:py-4 rounded-xl bg-amberaccent hover:bg-amber-600 text-white font-semibold text-base transition-all shadow-xl shadow-amberaccent/25">
                         <span>Canlı Demoyu İncele</span>
@@ -190,7 +179,6 @@
                     </a>
                 </div>
 
-                <!-- Güven Rozetleri / Temel Özellik Şeridi -->
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 max-w-4xl mx-auto">
                     <div class="bg-card/80 border border-borderline rounded-2xl p-4 flex items-center gap-3 text-left">
                         <div class="w-10 h-10 rounded-xl bg-amberaccent/15 flex items-center justify-center text-amberlight shrink-0">
@@ -215,8 +203,8 @@
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z"/></svg>
                         </div>
                         <div class="min-w-0">
-                            <div class="text-sm font-semibold text-[#fafaf9]">Offline & Yerel Veri</div>
-                            <div class="text-xs text-[#a8a29e]">İnternetsiz hızlı erişim</div>
+                            <div class="text-sm font-semibold text-[#fafaf9]">Offline &amp; Yerel Veri</div>
+                            <div class="text-xs text-[#a8a29e]">İnternetsiz çalışır</div>
                         </div>
                     </div>
                     <div class="bg-card/80 border border-borderline rounded-2xl p-4 flex items-center gap-3 text-left">
@@ -233,7 +221,6 @@
         </div>
     </section>
 
-    <!-- 3. Sektörel Çözümler (Filtrelenebilir Kartlar) -->
     <section id="cozumler" class="py-16 sm:py-20 bg-surface border-t border-b border-borderline">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-10 sm:mb-12">
@@ -242,7 +229,6 @@
                     <h2 class="font-display text-2xl sm:text-4xl font-bold text-[#fafaf9]">İşletmenize Hazır Amiral Gemisi Sistemler</h2>
                 </div>
 
-                <!-- Filtre Sekmeleri (Mobilde yatay kaydırılabilir) -->
                 <div class="flex items-center gap-2 overflow-x-auto pb-1 -mx-4 px-4 sm:mx-0 sm:px-0 sm:flex-wrap" id="sectorTabs">
                     <button type="button" data-filter="all" class="tab-btn shrink-0 px-4 py-2.5 rounded-xl text-sm font-semibold transition-all bg-amberaccent text-white border border-amberaccent">Tümü</button>
                     <button type="button" data-filter="foto_etkinlik" class="tab-btn shrink-0 px-4 py-2.5 rounded-xl text-sm font-semibold transition-all bg-card text-[#a8a29e] border border-borderline hover:border-amberaccent/50">Fotoğraf &amp; Etkinlik</button>
@@ -250,12 +236,10 @@
                 </div>
             </div>
 
-            <!-- Kartlar Grid -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6" id="solutionsGrid"></div>
         </div>
     </section>
 
-    <!-- 4. Öne Çıkan Teknik Özellikler (Bento Grid) -->
     <section id="ozellikler" class="py-16 sm:py-24">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
@@ -313,7 +297,6 @@
         </div>
     </section>
 
-    <!-- 5. Nasıl Çalışır? -->
     <section id="nasil-calisir" class="py-16 sm:py-20 bg-surface border-t border-b border-borderline">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
@@ -341,7 +324,6 @@
         </div>
     </section>
 
-    <!-- 6. Şeffaf Paketler -->
     <section id="paketler" class="py-16 sm:py-24">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
@@ -393,7 +375,6 @@
         </div>
     </section>
 
-    <!-- 7. İletişim & Demo Talep Formu -->
     <section id="iletisim" class="py-16 sm:py-20 bg-surface border-t border-borderline">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
@@ -488,7 +469,6 @@
         </div>
     </section>
 
-    <!-- 8. Footer -->
     <footer class="py-8 sm:py-10 bg-obsidian border-t border-borderline">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-[#a8a29e] text-center sm:text-left">
             <div>
@@ -503,7 +483,6 @@
         </div>
     </footer>
 
-    <!-- Mobil Sabit Alt Arama / WhatsApp Barı -->
     <div class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-obsidian/95 backdrop-blur-md border-t border-borderline px-3 pt-2.5 safe-bottom">
         <div class="max-w-md mx-auto grid grid-cols-2 gap-2.5">
             <a href="tel:05352250442" class="flex items-center justify-center gap-2 py-3 rounded-xl bg-card border border-borderline text-[#fafaf9] text-sm font-semibold">
@@ -517,7 +496,6 @@
         </div>
     </div>
 
-    <!-- 9. Etkileşimli Önizleme Modalı -->
     <div id="previewModal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center p-0 sm:p-4 bg-black/80 backdrop-blur-sm">
         <div class="bg-card border-t sm:border border-borderline rounded-t-2xl sm:rounded-2xl max-w-2xl w-full max-h-[88vh] sm:max-h-[90vh] overflow-y-auto p-5 sm:p-8 relative fade-in">
             <button type="button" onclick="closeModal()" class="sticky top-0 float-right min-w-[40px] min-h-[40px] rounded-xl bg-surface border border-borderline text-[#a8a29e] hover:text-white flex items-center justify-center" aria-label="Kapat">✕</button>
@@ -525,7 +503,6 @@
         </div>
     </div>
 
-    <!-- Bildirim (Toast) Kutusu -->
     <div id="toast" class="fixed bottom-20 lg:bottom-6 inset-x-4 sm:inset-x-auto sm:right-6 z-50 hidden items-center gap-3 px-4 sm:px-5 py-3.5 sm:py-4 rounded-xl bg-card border border-amberaccent text-[#fafaf9] shadow-2xl sm:max-w-sm">
         <span class="text-amberlight text-lg shrink-0">✓</span>
         <span id="toastText" class="text-sm font-medium"></span>
@@ -697,6 +674,7 @@
 
         function selectPackage(pkgName) {
             document.getElementById("fMessage").value = `${pkgName} hakkında bilgi ve demo talep ediyorum.`;
+            showToast(`"${pkgName}" seçildi.`);
         }
 
         const mobileMenuBtn = document.getElementById("mobileMenuBtn");
@@ -732,19 +710,27 @@
 
         function sendViaWhatsApp() {
             const name = document.getElementById("fName").value.trim() || "Merhaba";
-            const business = document.getElementById("fBusiness").value.trim();
+            const business = document.getElementById("fBusiness").value.trim() || "-";
             const sector = document.getElementById("fSector").value || "İşletme Yönetim Yazılımı";
-            const phone = document.getElementById("fPhone").value.trim();
-            const message = document.getElementById("fMessage").value.trim();
+            const phone = document.getElementById("fPhone").value.trim() || "-";
+            const message = document.getElementById("fMessage").value.trim() || "Ücretsiz demo ve fiyat bilgisi almak istiyorum.";
 
-            const text = `Merhaba Hüseyin Bey (Merly Ofis Yazılımı), sitenizden ulaşıyorum.%0A*Ad Soyad:* ${encodeURIComponent(name)}%0A*İşletme:* ${encodeURIComponent(business || '-')}%0A*İlgilenilen Çözüm:* ${encodeURIComponent(sector)}%0A*Telefon:* ${encodeURIComponent(phone || '-')}%0A*Not:* ${encodeURIComponent(message || 'Ücretsiz demo ve fiyat bilgisi almak istiyorum.')}`;
-            window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`, "_blank");
+            const rawText = [
+                "Merhaba Hüseyin Bey (Merly Ofis Yazılımı), sitenizden ulaşıyorum.",
+                `*Ad Soyad:* ${name}`,
+                `*İşletme:* ${business}`,
+                `*İlgilenilen Çözüm:* ${sector}`,
+                `*Telefon:* ${phone}`,
+                `*Not:* ${message}`
+            ].join("\n");
+
+            window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(rawText)}`, "_blank", "noopener,noreferrer");
         }
 
         function openWhatsAppQuick(e) {
             e.preventDefault();
             const text = encodeURIComponent("Merhaba Hüseyin Bey, Merly Ofis Yazılımı bünyesindeki aylık ücreti olmayan yönetim yazılımları için demo ve fiyat bilgisi almak istiyorum.");
-            window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`, "_blank");
+            window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`, "_blank", "noopener,noreferrer");
         }
 
         renderSolutions("all");
